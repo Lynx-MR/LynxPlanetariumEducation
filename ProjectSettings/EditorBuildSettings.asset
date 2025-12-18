@@ -4,8 +4,12 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Demo/Scenes/Planetarium.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 04e15224e03034b4eb77b69fce6cb251, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 486bbd1ca8feda243986dcf5893f0cda, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 1b824f7bd0426904d91945fa92541a7e, type: 2}
+  m_UseUCBPForAssetBundles: 0
