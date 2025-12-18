@@ -5,7 +5,7 @@ namespace Lynx.PlanetariumEdu
 { 
     public class QCM_Answer : MonoBehaviour
     {
-        protected XRGrabInteractable _intObj;
+        protected UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable _intObj;
         [SerializeField] private QCM_Manager manager;
         [SerializeField] private int answerIndex;
 
@@ -13,7 +13,7 @@ namespace Lynx.PlanetariumEdu
 
         protected virtual void Start()
         {
-            _intObj = GetComponent<XRGrabInteractable>();
+            _intObj = GetComponent<UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable>();
             _intObj.firstSelectEntered.AddListener(onGraspBegin);
             _intObj.lastSelectExited.AddListener(onGraspEnd);
         }
